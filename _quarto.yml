@@ -3,6 +3,8 @@ project:
   output-dir: docs
   execute-dir: project
 
+bibliography: library/references.bib
+link-citations: true
 date: 2026-11-03
 date-format: "MMM YYYY"
 
@@ -49,9 +51,11 @@ book:
         - 21-multiple-testing.qmd
         - 22-sample-size.qmd
         - 23-reporting.qmd
-    - part: "Reference"
-      chapters:
-        - 99-appendices.qmd
+
+  appendices:
+    - 99-appendix.qmd
+    - 99-references.qmd
+
 
 format:
   html:

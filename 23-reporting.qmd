@@ -186,4 +186,4 @@ The draft reverses the direction: the original estimate indicates a lower mean i
 
 ## Next step
 
-Use [Appendices and References](99-appendices.qmd) for a method chooser, terminology, and supporting references. Return to the relevant method chapter whenever a reporting claim depends on its assumptions.
+Use [Appendices and References](99-appendix.qmd) for a method chooser, terminology, and supporting references. Return to the relevant method chapter whenever a reporting claim depends on its assumptions.

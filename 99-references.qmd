@@ -1,0 +1,13 @@
+# References {.unnumbered #sec-references}
+
+::: {.cdi-message}
+- **ID:** STATS-024
+- **Type:** References
+- **Audience:** Learners, researchers, educators, and data analysts
+- **Theme:** Sources supporting statistical methods, interpretation, and reporting
+:::
+
+These sources support the statistical concepts and methods presented throughout this guide. The synthetic datasets and worked examples are teaching materials; they are not datasets from these publications.
+
+::: {#refs}
+:::

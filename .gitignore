@@ -48,3 +48,4 @@ __pycache__/
 /Archive*.zip
 
 # Keep results/ and docs/ tracked for the guide
+/.quarto/

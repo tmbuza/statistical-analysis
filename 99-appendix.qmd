@@ -1,4 +1,4 @@
-# Appendices and References {.unnumbered}
+# Appendices {.unnumbered}
 
 ::: {.cdi-message}
 - **ID:** STATS-099
@@ -84,7 +84,7 @@ Random assignment and random sampling serve different purposes. Neither can be i
 | “Adjusted” | Covariate adjustment, multiplicity adjustment, or another specific operation? |
 | “Verified by AI” | What reproducible checks were actually performed? |
 
-Statistical significance does not measure effect magnitude or practical importance. The American Statistical Association's 2016 statement also emphasizes transparent reporting and interpretation beyond threshold decisions; see the source below.
+Statistical significance does not measure effect magnitude or practical importance. The American Statistical Association's statement emphasizes transparent reporting and interpretation beyond threshold decisions [@Wasserstein2016].
 
 ## Appendix E: Script and execution index
 
@@ -168,7 +168,16 @@ Function documentation is an implementation reference, not a replacement for stu
 
 ### Statistical interpretation
 
-American Statistical Association (2016). [Statement announcement and six principles on statistical significance and p-values](https://www.amstat.org/asa/files/pdfs/p-valuestatement.pdf). This official document links to the published statement by Wasserstein and Lazar, *The ASA Statement on p-Values: Context, Process, and Purpose*, DOI: 10.1080/00031305.2016.1154108.
+@Wasserstein2016 explain why a p-value alone is insufficient for interpreting a result. Consider the estimated effect, uncertainty, study design, assumptions, and practical context.
+
+Full bibliographic details appear in the [References](99-references.qmd) chapter. Citation entries are maintained in `library/references.bib`, configured at the project level in `_quarto.yml`:
+
+```yaml
+bibliography: library/references.bib
+link-citations: true
+```
+
+Use citation keys in chapter text, for example `[@Wasserstein2016]`. Each key must match an entry in the bibliography file. Keep the `::: {#refs}` bibliography container in `99-references.qmd`.
 
 Use the statement for interpretation principles and the method-specific documentation for computational details. Verify any additional article, quotation, or AI-suggested citation before including it in a report.
 

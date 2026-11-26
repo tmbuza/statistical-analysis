@@ -3376,102 +3376,113 @@
     ]
   },
   {
-    "objectID": "99-appendices.html",
-    "href": "99-appendices.html",
-    "title": "Appendices and References",
+    "objectID": "99-appendix.html",
+    "href": "99-appendix.html",
+    "title": "Appendices",
     "section": "",
     "text": "Appendix A: Method chooser\nUse these appendices alongside the method chapters. A lookup table helps you navigate; it does not replace checking the question, design, assumptions, and target estimate.\nFor uncertainty resampling and null distributions, see 20 Resampling. For joint error control, see 21 Multiple testing. For study planning, see 22 Sample size. For writing findings, see 23 Reporting.\nMethods for complex surveys, survival outcomes, counts, equivalence, multilevel designs, and causal inference require additional treatment beyond this introductory guide.",
     "crumbs": [
-      "Reference",
-      "Appendices and References"
+      "Appendices",
+      "Appendices"
     ]
   },
   {
-    "objectID": "99-appendices.html#appendix-a-method-chooser",
-    "href": "99-appendices.html#appendix-a-method-chooser",
-    "title": "Appendices and References",
+    "objectID": "99-appendix.html#appendix-a-method-chooser",
+    "href": "99-appendix.html#appendix-a-method-chooser",
+    "title": "Appendices",
     "section": "",
     "text": "Question\nDesign and target\nChapter\n\n\n\n\nCompare a mean with a fixed reference\nIndependent numerical observations; population mean\n04 One-sample t-test\n\n\nCompare two means\nIndependent groups; population mean difference\n05 Welch’s t-test\n\n\nEstimate mean within-pair change\nMatched numerical measurements\n06 Paired t-test\n\n\nCompare independent outcomes using ranks\nTwo independent groups; distributional/rank-based question\n07 Mann–Whitney\n\n\nAssess a paired location shift\nNumerical differences with suitable symmetry\n08 Signed-rank test\n\n\nCompare several means\nIndependent groups; classical or Welch assumptions\n09 One-way ANOVA\n\n\nCompare several groups using ranks\nIndependent groups; common-distribution null\n10 Kruskal–Wallis\n\n\nCompare several repeated conditions\nIndependent units, dependent measurements within units\n11 Repeated-measures methods\n\n\nAssess categorical association\nIndependent contingency-table counts\n12 Chi-square\n\n\nAnalyze a small independent contingency table\nExact conditional association question\n13 Fisher’s exact test\n\n\nCompare proportions\nOne reference or two independent binary groups\n14 Proportion methods\n\n\nCompare paired binary proportions\nMatched binary measurements\n15 McNemar\n\n\nMeasure linear association\nTwo numerical variables on independent units\n16 Pearson correlation\n\n\nMeasure monotonic rank association\nMeaningfully ordered variables\n17 Spearman correlation\n\n\nModel a numerical conditional mean\nSuitable numerical outcome model\n18 Linear regression\n\n\nModel a binary event probability\nSuitable binary outcome model\n19 Logistic regression",
     "crumbs": [
-      "Reference",
-      "Appendices and References"
+      "Appendices",
+      "Appendices"
     ]
   },
   {
-    "objectID": "99-appendices.html#appendix-b-design-reminders",
-    "href": "99-appendices.html#appendix-b-design-reminders",
-    "title": "Appendices and References",
+    "objectID": "99-appendix.html#appendix-b-design-reminders",
+    "href": "99-appendix.html#appendix-b-design-reminders",
+    "title": "Appendices",
     "section": "Appendix B: Design reminders",
     "text": "Appendix B: Design reminders\n\n\n\n\n\n\n\nTerm\nPractical meaning\n\n\n\n\nIndependent unit\nA participant, plot, cluster, or other unit supplying independent information\n\n\nPaired measurements\nTwo observations linked by the same unit or justified matching\n\n\nRepeated measurements\nSeveral observations from the same unit\n\n\nClustered observations\nUnits sharing a higher-level grouping that may induce dependence\n\n\nRandom sampling\nA sampling mechanism supporting inference to a specified population\n\n\nRandom assignment\nAn allocation mechanism supporting a treatment comparison under additional conditions\n\n\n\nRandom assignment and random sampling serve different purposes. Neither can be inferred from the appearance of the data table. Unique identifiers do not prove independence.",
     "crumbs": [
-      "Reference",
-      "Appendices and References"
+      "Appendices",
+      "Appendices"
     ]
   },
   {
-    "objectID": "99-appendices.html#appendix-c-glossary",
-    "href": "99-appendices.html#appendix-c-glossary",
-    "title": "Appendices and References",
+    "objectID": "99-appendix.html#appendix-c-glossary",
+    "href": "99-appendix.html#appendix-c-glossary",
+    "title": "Appendices",
     "section": "Appendix C: Glossary",
     "text": "Appendix C: Glossary\n\n\n\n\n\n\n\nTerm\nMeaning\n\n\n\n\nParameter\nA quantity defined for a population or statistical model\n\n\nEstimator\nA rule for estimating a parameter from data\n\n\nEstimate\nThe value obtained by applying that rule\n\n\nStandard deviation\nVariation among observations\n\n\nStandard error\nSampling variability of an estimator under the specified design and model\n\n\nConfidence interval\nAn interval procedure with a stated long-run coverage property under assumptions\n\n\nPrediction interval\nAn interval for a new observation under a specified prediction model\n\n\nP-value\nProbability under the null and other test assumptions of a statistic at least as extreme as observed, under the stated extremeness rule\n\n\nEffect size\nMagnitude of a difference or relationship, in original or standardized units\n\n\nOdds\nEvent probability divided by one minus that probability\n\n\nPercentage-point difference\nAbsolute difference between percentages\n\n\nConfounding\nDistortion of an intended relationship by other variables in the causal structure\n\n\nExchangeability\nInvariance of a joint distribution to specified relabelings under the relevant model or design\n\n\nSphericity\nEqual variances of pairwise contrasts for the repeated conditions in the standard setting\n\n\nFWER\nProbability of at least one false rejection within a family\n\n\nFDR\nExpected false-discovery proportion, defined as zero when there are no rejections\n\n\nPower\nProbability of rejecting the null at a specified alternative under a design and test\n\n\nSensitivity analysis\nExamination of how conclusions change under justified alternative assumptions or decisions",
     "crumbs": [
-      "Reference",
-      "Appendices and References"
+      "Appendices",
+      "Appendices"
     ]
   },
   {
-    "objectID": "99-appendices.html#appendix-d-interpretation-checks",
-    "href": "99-appendices.html#appendix-d-interpretation-checks",
-    "title": "Appendices and References",
+    "objectID": "99-appendix.html#appendix-d-interpretation-checks",
+    "href": "99-appendix.html#appendix-d-interpretation-checks",
+    "title": "Appendices",
     "section": "Appendix D: Interpretation checks",
-    "text": "Appendix D: Interpretation checks\n\n\n\n\n\n\n\nIf you are about to write…\nCheck first\n\n\n\n\n“No effect”\nDoes the interval rule out effects that matter, or is the estimate imprecise?\n\n\n“Equivalent”\nWas a justified equivalence margin and matching procedure used?\n\n\n“Caused”\nDoes the design and causal argument support that claim?\n\n\n“Median test”\nDo the rank method and distributional conditions support a median interpretation?\n\n\n“Exact”\nWas the null distribution enumerated or calculated exactly, or only approximated/simulated?\n\n\n“95% CI”\nWhich construction, parameter, and adjustment status?\n\n\n“Higher by 20%”\nRelative percent change or percentage points?\n\n\n“Adjusted”\nCovariate adjustment, multiplicity adjustment, or another specific operation?\n\n\n“Verified by AI”\nWhat reproducible checks were actually performed?\n\n\n\nStatistical significance does not measure effect magnitude or practical importance. The American Statistical Association’s 2016 statement also emphasizes transparent reporting and interpretation beyond threshold decisions; see the source below.",
+    "text": "Appendix D: Interpretation checks\n\n\n\n\n\n\n\nIf you are about to write…\nCheck first\n\n\n\n\n“No effect”\nDoes the interval rule out effects that matter, or is the estimate imprecise?\n\n\n“Equivalent”\nWas a justified equivalence margin and matching procedure used?\n\n\n“Caused”\nDoes the design and causal argument support that claim?\n\n\n“Median test”\nDo the rank method and distributional conditions support a median interpretation?\n\n\n“Exact”\nWas the null distribution enumerated or calculated exactly, or only approximated/simulated?\n\n\n“95% CI”\nWhich construction, parameter, and adjustment status?\n\n\n“Higher by 20%”\nRelative percent change or percentage points?\n\n\n“Adjusted”\nCovariate adjustment, multiplicity adjustment, or another specific operation?\n\n\n“Verified by AI”\nWhat reproducible checks were actually performed?\n\n\n\nStatistical significance does not measure effect magnitude or practical importance. The American Statistical Association’s statement emphasizes transparent reporting and interpretation beyond threshold decisions (Wasserstein and Lazar 2016).",
     "crumbs": [
-      "Reference",
-      "Appendices and References"
+      "Appendices",
+      "Appendices"
     ]
   },
   {
-    "objectID": "99-appendices.html#appendix-e-script-and-execution-index",
-    "href": "99-appendices.html#appendix-e-script-and-execution-index",
-    "title": "Appendices and References",
+    "objectID": "99-appendix.html#appendix-e-script-and-execution-index",
+    "href": "99-appendix.html#appendix-e-script-and-execution-index",
+    "title": "Appendices",
     "section": "Appendix E: Script and execution index",
     "text": "Appendix E: Script and execution index\nRun scripts from the repository root. Chapter code uses plain language fences such as r, python, and bash, with no executable chunk braces. Rendering does not run the analysis scripts.\n\n\n\nChapter\nScript path\n\n\n\n\n02\nscripts/R/02-statistical-inference.R\n\n\n03\nscripts/python/03-check-data.py\n\n\n04\nscripts/R/04-one-sample-t-test.R\n\n\n05\nscripts/R/05-independent-t-test.R\n\n\n06\nscripts/R/06-paired-t-test.R\n\n\n07\nscripts/R/07-mann-whitney.R\n\n\n08\nscripts/R/08-wilcoxon-signed-rank.R\n\n\n09\nscripts/R/09-one-way-anova.R\n\n\n10\nscripts/R/10-kruskal-wallis.R\n\n\n11\nscripts/R/11-repeated-measures.R\n\n\n12\nscripts/R/12-chi-square.R\n\n\n13\nscripts/R/13-fisher-exact.R\n\n\n14\nscripts/R/14-proportions.R\n\n\n15\nscripts/R/15-mcnemar.R\n\n\n16\nscripts/R/16-pearson.R\n\n\n17\nscripts/R/17-spearman.R\n\n\n18\nscripts/R/18-linear-regression.R\n\n\n19\nscripts/R/19-logistic-regression.R\n\n\n20\nscripts/R/20-resampling.R\n\n\n21\nscripts/R/21-multiple-testing.R\n\n\n22\nscripts/R/22-sample-size.R\n\n\n23\nscripts/R/23-reporting.R\n\n\n\nThe index refers to the developed chapter packages. Copy their companion folders into the book repository before running commands. Earlier scaffold scripts may have different filenames; use each developed chapter’s linked script.\nRscript scripts/R/05-independent-t-test.R\npython scripts/python/03-check-data.py\nThe developed R examples use base R. The Python diagnostic example uses NumPy, SciPy, and Matplotlib. Keep a project-specific environment and record actual installed versions. Do not substitute a language’s simulated outputs for another language’s random sequence.\nThe Chapter 03 Python script regenerates its fixed teaching input. Most other scripts read supplied data and overwrite only their chapter-specific outputs. Review the script before adapting it to your own files.",
     "crumbs": [
-      "Reference",
-      "Appendices and References"
+      "Appendices",
+      "Appendices"
     ]
   },
   {
-    "objectID": "99-appendices.html#appendix-f-reproducibility-record",
-    "href": "99-appendices.html#appendix-f-reproducibility-record",
-    "title": "Appendices and References",
+    "objectID": "99-appendix.html#appendix-f-reproducibility-record",
+    "href": "99-appendix.html#appendix-f-reproducibility-record",
+    "title": "Appendices",
     "section": "Appendix F: Reproducibility record",
     "text": "Appendix F: Reproducibility record\nKeep the following with a completed analysis:\n\nOriginal inputs, data dictionary, provenance, and authorized access information.\nCleaning rules, exclusions, missingness decisions, and input checks.\nThe question, target estimate, analysis plan, and later changes.\nScripts, software versions, package environment, and random seeds where relevant.\nExported numeric results and figures used in the report.\nAI prompts or suggestions that materially affected decisions, plus human checks.\n\nIn R, inspect documentation and record the environment locally:\nhelp(\"t.test\", package = \"stats\")\nhelp(\"wilcox.test\", package = \"stats\")\nsessionInfo()\ncitation()\nThese are displayed commands for you to run, not executable book chunks. Prefer your installed-version help when checking actual behavior; online documentation may describe a different R release.",
     "crumbs": [
-      "Reference",
-      "Appendices and References"
+      "Appendices",
+      "Appendices"
     ]
   },
   {
-    "objectID": "99-appendices.html#appendix-g-documentation-and-references",
-    "href": "99-appendices.html#appendix-g-documentation-and-references",
-    "title": "Appendices and References",
+    "objectID": "99-appendix.html#appendix-g-documentation-and-references",
+    "href": "99-appendix.html#appendix-g-documentation-and-references",
+    "title": "Appendices",
     "section": "Appendix G: Documentation and references",
-    "text": "Appendix G: Documentation and references\n\nR method documentation\nThe R stats documentation index provides function help and references. The online development manual can change; verify behavior against the installed R version used for an analysis.\nUse its entries for the functions below, or call help() locally:\n\n\n\n\n\n\n\nTopic\nFunctions to look up\n\n\n\n\nMean comparisons\nt.test, oneway.test, aov, TukeyHSD\n\n\nRank methods\nwilcox.test, kruskal.test, friedman.test\n\n\nCategorical data\nchisq.test, fisher.test, binom.test, prop.test, mcnemar.test\n\n\nAssociation and regression\ncor.test, lm, glm, predict.lm, predict.glm, confint\n\n\nMultiplicity and planning\np.adjust, power.t.test\n\n\n\nFunction documentation is an implementation reference, not a replacement for study-design reasoning. Read its details, assumptions, warning behavior, and cited methodological sources before extending an example.\n\n\nStatistical interpretation\nAmerican Statistical Association (2016). Statement announcement and six principles on statistical significance and p-values. This official document links to the published statement by Wasserstein and Lazar, The ASA Statement on p-Values: Context, Process, and Purpose, DOI: 10.1080/00031305.2016.1154108.\nUse the statement for interpretation principles and the method-specific documentation for computational details. Verify any additional article, quotation, or AI-suggested citation before including it in a report.",
+    "text": "Appendix G: Documentation and references\n\nR method documentation\nThe R stats documentation index provides function help and references. The online development manual can change; verify behavior against the installed R version used for an analysis.\nUse its entries for the functions below, or call help() locally:\n\n\n\n\n\n\n\nTopic\nFunctions to look up\n\n\n\n\nMean comparisons\nt.test, oneway.test, aov, TukeyHSD\n\n\nRank methods\nwilcox.test, kruskal.test, friedman.test\n\n\nCategorical data\nchisq.test, fisher.test, binom.test, prop.test, mcnemar.test\n\n\nAssociation and regression\ncor.test, lm, glm, predict.lm, predict.glm, confint\n\n\nMultiplicity and planning\np.adjust, power.t.test\n\n\n\nFunction documentation is an implementation reference, not a replacement for study-design reasoning. Read its details, assumptions, warning behavior, and cited methodological sources before extending an example.\n\n\nStatistical interpretation\nWasserstein and Lazar (2016) explain why a p-value alone is insufficient for interpreting a result. Consider the estimated effect, uncertainty, study design, assumptions, and practical context.\nFull bibliographic details appear in the References chapter. Citation entries are maintained in library/references.bib, configured at the project level in _quarto.yml:\nbibliography: library/references.bib\nlink-citations: true\nUse citation keys in chapter text, for example [@Wasserstein2016]. Each key must match an entry in the bibliography file. Keep the ::: {#refs} bibliography container in 99-references.qmd.\nUse the statement for interpretation principles and the method-specific documentation for computational details. Verify any additional article, quotation, or AI-suggested citation before including it in a report.",
     "crumbs": [
-      "Reference",
-      "Appendices and References"
+      "Appendices",
+      "Appendices"
     ]
   },
   {
-    "objectID": "99-appendices.html#appendix-h-guide-validation-status",
-    "href": "99-appendices.html#appendix-h-guide-validation-status",
-    "title": "Appendices and References",
+    "objectID": "99-appendix.html#appendix-h-guide-validation-status",
+    "href": "99-appendix.html#appendix-h-guide-validation-status",
+    "title": "Appendices",
     "section": "Appendix H: Guide validation status",
-    "text": "Appendix H: Guide validation status\nThe developed chapters provide synthetic examples, scripts, and interpretation checks. Numerical examples were checked with independent Python calculations where reported during development. Such checks do not constitute execution of the R scripts.\nR execution, generated R figures, and complete Quarto rendering still require validation in the target environment. Some chapters intentionally omit particular effect intervals or advanced procedures and state those limits explicitly. Simulation outputs in Chapter 20 must be obtained from the supplied R script before being reported as R results.\nBefore publishing the guide, run the scripts, inspect output tables and figures, render the assembled book, and resolve any broken links or discrepancies. Ensure the title page, Preface status, and method chapters describe the same release state.",
+    "text": "Appendix H: Guide validation status\nThe developed chapters provide synthetic examples, scripts, and interpretation checks. Numerical examples were checked with independent Python calculations where reported during development. Such checks do not constitute execution of the R scripts.\nR execution, generated R figures, and complete Quarto rendering still require validation in the target environment. Some chapters intentionally omit particular effect intervals or advanced procedures and state those limits explicitly. Simulation outputs in Chapter 20 must be obtained from the supplied R script before being reported as R results.\nBefore publishing the guide, run the scripts, inspect output tables and figures, render the assembled book, and resolve any broken links or discrepancies. Ensure the title page, Preface status, and method chapters describe the same release state.\n\n\n\n\nWasserstein, Ronald L., and Nicole A. Lazar. 2016. “The ASA Statement on p-Values: Context, Process, and Purpose.” The American Statistician 70 (2): 129–33. https://doi.org/10.1080/00031305.2016.1154108.",
     "crumbs": [
-      "Reference",
-      "Appendices and References"
+      "Appendices",
+      "Appendices"
+    ]
+  },
+  {
+    "objectID": "99-references.html",
+    "href": "99-references.html",
+    "title": "References",
+    "section": "",
+    "text": "ID: STATS-024\nType: References\nAudience: Learners, researchers, educators, and data analysts\nTheme: Sources supporting statistical methods, interpretation, and reporting\n\n\nThese sources support the statistical concepts and methods presented throughout this guide. The synthetic datasets and worked examples are teaching materials; they are not datasets from these publications.\n\n\nWasserstein, Ronald L., and Nicole A. Lazar. 2016. “The\nASA Statement on p-Values: Context, Process, and\nPurpose.” The American Statistician 70 (2): 129–33. https://doi.org/10.1080/00031305.2016.1154108.",
+    "crumbs": [
+      "Appendices",
+      "References"
     ]
   }
 ]
